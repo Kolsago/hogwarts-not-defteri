@@ -1,0 +1,43 @@
+{
+  "name": "hogwarts-not-defteri",
+  "version": "1.0.0",
+  "private": true,
+  "main": "electron.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "electron": "node_modules\\electron\\dist\\electron.exe .",
+    "electron-build": "electron-builder --win"
+  },
+  "dependencies": {
+    "firebase": "latest",
+    "framer-motion": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "electron": "^33.0.0",
+    "electron-builder": "^26.15.3",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  },
+  "build": {
+    "appId": "com.hogwarts.notdefteri",
+    "productName": "Hogwarts Not Defteri",
+    "files": [
+      "electron.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
