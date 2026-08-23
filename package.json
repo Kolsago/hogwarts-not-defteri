@@ -11,11 +11,14 @@
     "electron-build": "electron-builder --win"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
     "firebase": "latest",
     "framer-motion": "latest",
+    "lucide-react": "^1.33.0",
     "next": "latest",
     "react": "latest",
-    "react-dom": "latest"
+    "react-dom": "latest",
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "latest",
