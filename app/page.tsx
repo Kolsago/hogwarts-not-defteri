@@ -1061,17 +1061,18 @@ export default function Home() {
         </motion.div>
       )}
 
-      <div style={{
-        width: '300px',
-        background: 'rgba(26, 26, 46, 0.85)',
-        backdropFilter: 'blur(12px)',
-        borderRight: `2px solid ${accentColor}`,
-        display: 'flex',
-        flexDirection: 'column',
-        position: 'relative',
-        zIndex: 10,
-        transition: 'border-color 1s ease'
-      }}>
+     <div style={{
+  width: typeof window !== 'undefined' && window.innerWidth < 768 ? '250px' : '300px',
+  minWidth: typeof window !== 'undefined' && window.innerWidth < 768 ? '250px' : '300px',
+  background: 'rgba(26, 26, 46, 0.85)',
+  backdropFilter: 'blur(12px)',
+  borderRight: `2px solid ${accentColor}`,
+  display: 'flex',
+  flexDirection: 'column',
+  position: 'relative',
+  zIndex: 10,
+  transition: 'border-color 1s ease'
+}}>
         <div style={{
           padding: '20px',
           borderBottom: `1px solid ${accentColor}`,
@@ -1267,8 +1268,18 @@ export default function Home() {
           </div>
         </div>
 
-        <div style={{ flex: 1, display: 'flex', overflow: 'hidden' }}>
-          <div style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
+       <div style={{ 
+  flex: 1, 
+  display: 'flex', 
+  overflow: 'hidden',
+  flexDirection: typeof window !== 'undefined' && window.innerWidth < 768 ? 'column' : 'row'
+}}>
+  <div style={{ 
+    flex: 1, 
+    display: 'flex', 
+    flexDirection: 'column',
+    minHeight: typeof window !== 'undefined' && window.innerWidth < 768 ? '50%' : 'auto'
+  }}>
             <input
               type="text"
               value={title}
@@ -1305,13 +1316,15 @@ export default function Home() {
             />
           </div>
 
-          <div style={{
-            flex: 1,
-            overflowY: 'auto',
-            padding: '20px',
-            background: 'rgba(26, 26, 46, 0.5)',
-            borderLeft: `1px solid ${accentColor}`
-          }}>
+         <div style={{
+  flex: 1,
+  overflowY: 'auto',
+  padding: '20px',
+  background: 'rgba(26, 26, 46, 0.5)',
+  borderLeft: typeof window !== 'undefined' && window.innerWidth < 768 ? 'none' : `1px solid ${accentColor}`,
+  borderTop: typeof window !== 'undefined' && window.innerWidth < 768 ? `1px solid ${accentColor}` : 'none',
+  minHeight: typeof window !== 'undefined' && window.innerWidth < 768 ? '50%' : 'auto'
+}}>
             <div
               dangerouslySetInnerHTML={{ __html: renderMarkdown(content) }}
               style={{ color: '#c0b090', lineHeight: '1.8', fontSize: '16px' }}
