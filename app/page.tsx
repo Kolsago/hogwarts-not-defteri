@@ -24,9 +24,42 @@ const HOUSES = [
 ]
 
 const ROLES = [
-  { name: 'Öğrenci', icon: '📚', color: '#2e8b57', gradient: 'linear-gradient(135deg, #1a472a 0%, #2e8b57 100%)', bgGradient: 'linear-gradient(135deg, #0a1a0a 0%, #1a2a1a 30%, #2a4a2a 60%, #3a5a3a 100%)' },
-  { name: 'Profesör', icon: '🎓', color: '#8B4513', gradient: 'linear-gradient(135deg, #2c1810 0%, #8B4513 100%)', bgGradient: 'linear-gradient(135deg, #1a0f0a 0%, #2a1a10 30%, #8B4513 60%, #d4a574 100%)' },
-  { name: 'Bakanlık Çalışanı', icon: '🏛️', color: '#4a4a8a', gradient: 'linear-gradient(135deg, #1a1a3a 0%, #4a4a8a 100%)', bgGradient: 'linear-gradient(135deg, #0a0a1a 0%, #1a1a2a 30%, #2a2a4a 60%, #4a4a8a 100%)' },
+  { 
+    name: 'Öğrenci', 
+    icon: '📚', 
+    color: '#2e8b57', 
+    gradient: 'linear-gradient(135deg, #1a472a 0%, #2e8b57 100%)', 
+    bgGradient: 'linear-gradient(135deg, #0a1a0a 0%, #1a2a1a 30%, #2a4a2a 60%, #3a5a3a 100%)',
+    doorColor: '#1a472a',
+    doorHighlight: '#2e8b57',
+    particleColor: '#2e8b57',
+    effectIcon: '📖',
+    doorPattern: 'repeating-linear-gradient(45deg, #1a472a 0px, #1a472a 10px, #2e8b57 10px, #2e8b57 20px)'
+  },
+  { 
+    name: 'Profesör', 
+    icon: '🎓', 
+    color: '#8B4513', 
+    gradient: 'linear-gradient(135deg, #2c1810 0%, #8B4513 100%)', 
+    bgGradient: 'linear-gradient(135deg, #1a0f0a 0%, #2a1a10 30%, #8B4513 60%, #d4a574 100%)',
+    doorColor: '#2c1810',
+    doorHighlight: '#8B4513',
+    particleColor: '#8B4513',
+    effectIcon: '🪄',
+    doorPattern: 'repeating-linear-gradient(45deg, #2c1810 0px, #2c1810 10px, #8B4513 10px, #8B4513 20px)'
+  },
+  { 
+    name: 'Bakanlık Çalışanı', 
+    icon: '🏛️', 
+    color: '#4a4a8a', 
+    gradient: 'linear-gradient(135deg, #1a1a3a 0%, #4a4a8a 100%)', 
+    bgGradient: 'linear-gradient(135deg, #0a0a1a 0%, #1a1a2a 30%, #2a2a4a 60%, #4a4a8a 100%)',
+    doorColor: '#1a1a3a',
+    doorHighlight: '#4a4a8a',
+    particleColor: '#4a4a8a',
+    effectIcon: '📜',
+    doorPattern: 'repeating-linear-gradient(45deg, #1a1a3a 0px, #1a1a3a 10px, #4a4a8a 10px, #4a4a8a 20px)'
+  },
 ]
 
 function extractWikiLinks(content: string): string[] {
